@@ -9,13 +9,7 @@ public class StudentTest {
         //try/catch 구문 선언
         try {
             //Student 객체 생성
-            Student student = new Student();
-
-            //학생 정보 설정
-            student.setStudentId("20260001");
-            student.setName("김민수");
-            student.setMajor("컴퓨터공학");
-            student.setGrade(3);
+        	Student student = new Student("20260001", "김민수", "컴퓨터공학", 3);
 
             //학생 정보 출력
             System.out.println(student.getName() + " / " +

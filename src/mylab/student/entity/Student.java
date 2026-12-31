@@ -7,7 +7,15 @@ public class Student {
     private String name;
     private String major;
     private int grade;
-	public String getStudentId() {
+    public Student(String studentId, String name, String major, int grade)
+            throws InvalidGradeException {
+        setStudentId(studentId);
+        setName(name);
+        setMajor(major);
+        setGrade(grade);
+    }
+    
+    public String getStudentId() {
 		return studentId;
 	}
 	public void setStudentId(String studentId) {
